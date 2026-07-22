@@ -1,0 +1,8 @@
+name: GH-200-hello
+on: push
+jobs:
+  hello-world:
+    runs-on: ubuntu-latest
+    steps:
+      - name: say hello
+        run: echo "hello"
